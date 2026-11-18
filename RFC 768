@@ -104,30 +104,28 @@ Uma interface de usuário deve permitir
 RFC 768                                           User Datagram Protocol
                                                             IP Interface
 
-IP Interface
+Interface IP
 -------------
+O módulo UDP tem que ser capaz de determinar o endereço de internet da origem
+e do destino e o campo de protocolo do cabeçalho da internet. Uma possível inter-
+face UDP/IP retornaria todo o datagrama da internet incluindo todos os cabeçalhos
+de internet na resposta de uma operação de recepção. Tal interface também permitiria
+o UDP a passar um datagrama de internet completo com o cabeçalho para o IP enviar.
+O IP verificaria certos campos para consistência e computaria a soma de verificação
+do cabeçalho da internet.
 
-The UDP module  must be able to determine  the  source  and  destination
-internet addresses and the protocol field from the internet header.  One
-possible  UDP/IP  interface  would return  the whole  internet  datagram
-including all of the internet header in response to a receive operation.
-Such an interface  would  also allow  the UDP to pass  a  full  internet
-datagram  complete  with header  to the IP to send.  The IP would verify
-certain fields for consistency and compute the internet header checksum.
-
-Protocol Application
+Aplicação do Protocolo
 --------------------
 
-The major uses of this protocol is the Internet Name Server [3], and the
-Trivial File Transfer [4].
+Os maiores usos desse protocolo é o Servidor de Nomes da Internet, e a Transferência
+Trivial de Arquivos [4].
 
-Protocol Number
+Número de Protocolo
 ---------------
+Esse é o protocolo 17 (octal 21) quando usado com o Protocolo de Internet.
+Outros números de protocolos estão listados em [5].
 
-This is protocol  17 (21 octal)  when used  in  the  Internet  Protocol.
-Other protocol numbers are listed in [5].
-
-References
+Referências
 ----------
 
 [1]     Postel,   J.,   "Internet  Protocol,"  RFC 760,  USC/Information
@@ -145,4 +143,4 @@ References
 [5]     Postel,   J.,   "Assigned   Numbers,"  USC/Information  Sciences
         Institute, RFC 762, January 1980.
 
-Postel                                                          [page 3]
+Postel                                                          [pagina 3]
