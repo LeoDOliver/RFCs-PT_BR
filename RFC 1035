@@ -1,18 +1,18 @@
 Network Working Group                                     P. Mockapetris
 Request for Comments: 1035                                           ISI
-                                                           November 1987
-Obsoletes: RFCs 882, 883, 973
+                                                           Novembro 1987
+Obsoletas: RFCs 882, 883, 973
 
-            DOMAIN NAMES - IMPLEMENTATION AND SPECIFICATION
+            NOMES DE DOMÍNIO - IMPLEMENTAÇÃO E ESPECIFICAÇÃO
 
 
-1. STATUS OF THIS MEMO
+1. ESTADO DESSE MEMORANDO
 
-This RFC describes the details of the domain system and protocol, and
-assumes that the reader is familiar with the concepts discussed in a
-companion RFC, "Domain Names - Concepts and Facilities" [RFC-1034].
+Essa RFC descreve os detalhes do sistema e protocolo de domínio, e supõe
+que o leitor está familiriazado com os conceitos discutiods em uma RFC
+associada, "Nomes de Domínio - Conceitos e Instalações"  [RFC-1034].
 
-The domain system is a mixture of functions and data types which are an
+O sistema de domínio é uma mistura de tipos de funções e dados nos quais are an
 official protocol and functions and data types which are still
 experimental.  Since the domain system is intentionally extensible, new
 data types and experimental behavior should always be expected in parts
@@ -28,13 +28,13 @@ The reader is especially cautioned not to depend on the values which
 appear in examples to be current or complete, since their purpose is
 primarily pedagogical.  Distribution of this memo is unlimited.
 
-                           Table of Contents
+                           Tabela de Conteúdo
 
-  1. STATUS OF THIS MEMO                                              1
-  2. INTRODUCTION                                                     3
-      2.1. Overview                                                   3
-      2.2. Common configurations                                      4
-      2.3. Conventions                                                7
+  1. ESTADO DESSE MEMORANDO                                           1
+  2. INTRODUCÃO                                                       3
+      2.1. Revisão                                                    3
+      2.2. Configurações comuns                                       4
+      2.3. Convenções                                                 7
           2.3.1. Preferred name syntax                                7
           2.3.2. Data Transmission Order                              8
           2.3.3. Character Case                                       9
