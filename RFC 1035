@@ -12,14 +12,14 @@ Essa RFC descreve os detalhes do sistema e protocolo de domínio, e supõe
 que o leitor está familiriazado com os conceitos discutiods em uma RFC
 associada, "Nomes de Domínio - Conceitos e Instalações"  [RFC-1034].
 
-O sistema de domínio é uma mistura de tipos de funções e dados nos quais are an
-official protocol and functions and data types which are still
-experimental.  Since the domain system is intentionally extensible, new
-data types and experimental behavior should always be expected in parts
-of the system beyond the official protocol.  The official protocol parts
-include standard queries, responses and the Internet class RR data
-formats (e.g., host addresses).  Since the previous RFC set, several
-definitions have changed, so some previous definitions are obsolete.
+O sistema de domínio é uma mistura de tipos de funções e dados os quais estão
+protocolo oficial e tipos de funções e dados os quais ainda estão em
+experimentação. Já que o sistema de domínio é intencionalmente extensivel, novos
+tipos de dados e comportamento experiemental sempre devem ser esperados em partes
+do sistema além do protocolo oficial.  As partes do protocolo oficial
+incluem consultas e respostas padrões, e os formatos de dados da classe 
+da Internet RR (e.g., endereços de host).  Desde o conjunto de RFC anterior, muitas definições
+definições mudaram, então algumas definições anteriores estão obsoletas.
 
 Experimental or obsolete features are clearly marked in these RFCs, and
 such information should be used with caution.
