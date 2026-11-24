@@ -21,8 +21,8 @@ incluem consultas e respostas padrões, e os formatos de dados da classe
 da Internet RR (e.g., endereços de host).  Desde o conjunto de RFC anterior, muitas definições
 definições mudaram, então algumas definições anteriores estão obsoletas.
 
-Experimental or obsolete features are clearly marked in these RFCs, and
-such information should be used with caution.
+Recursos experiementais e obsoletos estão claramente marcados nessas RFCs, e
+e tais informações devem ser usadas com cuidado.
 
 The reader is especially cautioned not to depend on the values which
 appear in examples to be current or complete, since their purpose is
