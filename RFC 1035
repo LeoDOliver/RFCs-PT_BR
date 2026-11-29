@@ -126,9 +126,9 @@ RFC 1035        Domain Implementation and Specification    November 1987
 
 2.1. Visão Geral
 
-The goal of domain names is to provide a mechanism for naming resources
-in such a way that the names are usable in different hosts, networks,
-protocol families, internets, and administrative organizations.
+O objetivo de nomes de domínio é fornecer um mecanismo para nomear recursos
+de uma maneira que os nomes sejam utilizaveis em diferentes hospedeiros, redes,
+familia de protocolos, internets, e organizações administrativas.
 
 From the user's point of view, domain names are useful as arguments to a
 local agent, called a resolver, which retrieves information associated
