@@ -35,8 +35,8 @@ primarily pedagogical.  Distribution of this memo is unlimited.
       2.1. Revisão                                                    3
       2.2. Configurações comuns                                       4
       2.3. Convenções                                                 7
-          2.3.1. Preferred name syntax                                7
-          2.3.2. Data Transmission Order                              8
+          2.3.1. Sintaxe de Nomes Preferencial                        7
+          2.3.2. Pedido (Ordem) de Transmissão de Dados                       8
           2.3.3. Character Case                                       9
           2.3.4. Size limits                                         10
   3. DOMAIN NAME SPACE AND RR DEFINITIONS                            10
@@ -122,9 +122,9 @@ RFC 1035        Domain Implementation and Specification    November 1987
   9. REFERENCES and BIBLIOGRAPHY                                     50
   Index                                                              54
 
-2. INTRODUCTION
+2. INTRODUÇÃO
 
-2.1. Overview
+2.1. Visão Geral
 
 The goal of domain names is to provide a mechanism for naming resources
 in such a way that the names are usable in different hosts, networks,
