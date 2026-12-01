@@ -140,8 +140,8 @@ the domain tree is a single information space; the resolver is
 responsible for hiding the distribution of data among name servers from
 the user.
 
-From the resolver's point of view, the database that makes up the domain
-space is distributed among various name servers.  Different parts of the
+Do ponto de vista do usuário, o banco de dados que forma o espaço de dominios
+está distribuido entre varios servidores de nomes.  Different parts of the
 domain space are stored in different name servers, although a particular
 data item will be stored redundantly in two or more name servers.  The
 resolver starts with knowledge of at least one name server.  When the
