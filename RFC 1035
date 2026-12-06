@@ -142,8 +142,8 @@ the user.
 
 Do ponto de vista do usuário, o banco de dados que forma o espaço de dominios
 está distribuido entre varios servidores de nomes.  Diferentes partes do
-espaço de domínio estão armazenadas em diferentes servidores de nomes, although a particular
-data item will be stored redundantly in two or more name servers.  The
+espaço de domínio estão armazenadas em diferentes servidores de nomes, por mais
+que um item de dados especifico seja armazenado redundantemente em dois ou mais servidores de nomes.  The
 resolver starts with knowledge of at least one name server.  When the
 resolver processes a user query it asks a known name server for the
 information; in return, the resolver either receives the desired
