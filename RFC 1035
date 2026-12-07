@@ -130,9 +130,9 @@ O objetivo de nomes de domínio é fornecer um mecanismo para nomear recursos
 de uma maneira que os nomes sejam utilizaveis em diferentes hospedeiros, redes,
 familia de protocolos, internets, e organizações administrativas.
 
-Do ponto de vista do usuário, nomes de dominio are useful as arguments to a
-local agent, called a resolver, which retrieves information associated
-with the domain name.  Thus a user might ask for the host address or
+Do ponto de vista do usuário, nomes de dominio são uteis como argumentos para
+um agente local, chamado resolver, o qual recupera informações associadas
+com o nome de domínio.  Thus a user might ask for the host address or
 mail information associated with a particular domain name.  To enable
 the user to request a particular type of information, an appropriate
 query type is passed to the resolver with the domain name.  To the user,
