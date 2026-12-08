@@ -133,12 +133,11 @@ familia de protocolos, internets, e organizações administrativas.
 Do ponto de vista do usuário, nomes de dominio são uteis como argumentos para
 um agente local, chamado resolver, o qual recupera informações associadas
 com o nome de domínio.  Assim um usuario pode perguntar pelo endereço do host ou
-informações de e-mail associadas a um nome de domínio especifico.  To enable
-the user to request a particular type of information, an appropriate
-query type is passed to the resolver with the domain name.  To the user,
-the domain tree is a single information space; the resolver is
-responsible for hiding the distribution of data among name servers from
-the user.
+informações de e-mail associadas a um nome de domínio especifico.  Para habilitar
+o usuário a requisitar um tipo particular de informação, um tipo apropiado de consulta
+é passada para o resolver com o nome de domínio.  Para o usuário, a arvore de domínio
+é um espaço de informação único; o resolver é o responsável por esconder  do usuário
+a distribução de dados entre servidores de nome.
 
 Do ponto de vista do usuário, o banco de dados que forma o espaço de dominios
 está distribuido entre varios servidores de nomes.  Diferentes partes do
