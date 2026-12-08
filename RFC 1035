@@ -132,8 +132,8 @@ familia de protocolos, internets, e organizações administrativas.
 
 Do ponto de vista do usuário, nomes de dominio são uteis como argumentos para
 um agente local, chamado resolver, o qual recupera informações associadas
-com o nome de domínio.  Thus a user might ask for the host address or
-mail information associated with a particular domain name.  To enable
+com o nome de domínio.  Assim um usuario pode perguntar pelo endereço do host ou
+informações de e-mail associadas a um nome de domínio especifico.  To enable
 the user to request a particular type of information, an appropriate
 query type is passed to the resolver with the domain name.  To the user,
 the domain tree is a single information space; the resolver is
