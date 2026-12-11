@@ -146,8 +146,8 @@ que um item de dados especifico seja armazenado redundantemente em dois ou mais 
 O resolver inicia com o conhecimento de pelo menos um servidor de nome.  Quando o 
 resolver processa uma consulta do usuário ele pergunta a um servidor de nomes conhecido pela
 informação; em retorno, o resolver ou recebe a informação desejada ou uma referência a outro servidor de nomes.  
-Using these referrals, resolvers learn the identities and contents of other name
-servers.  Resolvers are responsible for dealing with the distribution of
+Usando essas referências, resolvers aprendem as identidades e conteúdos de outros servidores
+de nome.  Resolvers are responsible for dealing with the distribution of
 the domain space and dealing with the effects of name server failure by
 consulting redundant databases in other servers.
 
