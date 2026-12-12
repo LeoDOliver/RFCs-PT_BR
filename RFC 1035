@@ -147,9 +147,9 @@ O resolver inicia com o conhecimento de pelo menos um servidor de nome.  Quando 
 resolver processa uma consulta do usuário ele pergunta a um servidor de nomes conhecido pela
 informação; em retorno, o resolver ou recebe a informação desejada ou uma referência a outro servidor de nomes.  
 Usando essas referências, resolvers aprendem as identidades e conteúdos de outros servidores
-de nome.  Resolvers are responsible for dealing with the distribution of
-the domain space and dealing with the effects of name server failure by
-consulting redundant databases in other servers.
+de nome.  Resolvers são responsaveis por lidar com a distribuição do
+espaço de domínio e lidar com os efeitos das falhas do servidor de nomes ao
+consultar databases redundantes em outros servidores.
 
 Name servers manage two kinds of data.  The first kind of data held in
 sets called zones; each zone is the complete database for a particular
