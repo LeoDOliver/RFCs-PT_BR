@@ -152,7 +152,7 @@ espaço de domínio e lidar com os efeitos das falhas do servidor de nomes ao
 consultar databases redundantes em outros servidores.
 
 Servidores de nomes gerenciam dois tipos de dados.  O primeiro tipo de dados é mantido em
-conjuntos chamadas zonas; each zone is the complete database for a particular
+conjuntos chamadas zonas; cada zona é o database completo for a particular
 "pruned" subtree of the domain space.  This data is called
 authoritative.  A name server periodically checks to make sure that its
 zones are up to date, and if not, obtains a new copy of updated zones
