@@ -26,7 +26,7 @@ e tais informações devem ser usadas com cuidado.
 
 O leitor é avisado especialmente em não confiar nos valores que 
 aparecem nos exemplos para serem atuais ou completos, já que o proposito deles é
-primeiramente pedagogico.  Distribution of this memo is unlimited.
+primeiramente pedagogico.  A distribuição desse memorando é ilimitada.
 
                            Tabela de Conteúdo
 
@@ -152,8 +152,8 @@ espaço de domínio e lidar com os efeitos das falhas do servidor de nomes ao
 consultar databases redundantes em outros servidores.
 
 Servidores de nomes gerenciam dois tipos de dados.  O primeiro tipo de dados é mantido em
-conjuntos chamadas zonas; cada zona é o database completo for a particular
-"pruned" subtree of the domain space.  This data is called
+conjuntos chamadas zonas; cada zona é o database completo  para uma sub-arvore "podada" 
+especifica do espaço de domínio.  This data is called
 authoritative.  A name server periodically checks to make sure that its
 zones are up to date, and if not, obtains a new copy of updated zones
 
