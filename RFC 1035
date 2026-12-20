@@ -153,9 +153,9 @@ consultar databases redundantes em outros servidores.
 
 Servidores de nomes gerenciam dois tipos de dados.  O primeiro tipo de dados é mantido em
 conjuntos chamadas zonas; cada zona é o database completo  para uma sub-arvore "podada" 
-especifica do espaço de domínio.  This data is called
-authoritative.  A name server periodically checks to make sure that its
-zones are up to date, and if not, obtains a new copy of updated zones
+especifica do espaço de domínio. Esses dados são chamados autoritativos.  
+um servidor de nomes o verifica periodicamente para ter certeza que as zonas estão atualizadas,
+and if not, obtains a new copy of updated zones
 
 
 
