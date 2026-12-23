@@ -155,7 +155,7 @@ Servidores de nomes gerenciam dois tipos de dados.  O primeiro tipo de dados é 
 conjuntos chamadas zonas; cada zona é o database completo  para uma sub-arvore "podada" 
 especifica do espaço de domínio. Esses dados são chamados autoritativos.  
 um servidor de nomes o verifica periodicamente para ter certeza que as zonas estão atualizadas,
-and if not, obtains a new copy of updated zones
+e senão, obtem uma copia nova das zonas atualizadas
 
 
 
@@ -164,7 +164,7 @@ Mockapetris                                                     [Page 3]
 RFC 1035        Domain Implementation and Specification    November 1987
 
 
-from master files stored locally or in another name server.  The second
+dos arquivos mestres armazenados localmente ou em outro servidor de nomes.  The second
 kind of data is cached data which was acquired by a local resolver.
 This data may be incomplete, but improves the performance of the
 retrieval process when non-local data is repeatedly accessed.  Cached
