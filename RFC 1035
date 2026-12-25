@@ -165,7 +165,7 @@ RFC 1035        Domain Implementation and Specification    November 1987
 
 
 dos arquivos mestres armazenados localmente ou em outro servidor de nomes.  O segundo 
-tipo de dados são dados em cache which was acquired by a local resolver.
+tipo de dados são dados em cache os quais foram adquiridos por um resolver local.
 This data may be incomplete, but improves the performance of the
 retrieval process when non-local data is repeatedly accessed.  Cached
 data is eventually discarded by a timeout mechanism.
