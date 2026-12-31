@@ -167,7 +167,7 @@ RFC 1035        Domain Implementation and Specification    November 1987
 dos arquivos mestres armazenados localmente ou em outro servidor de nomes.  O segundo 
 tipo de dados são dados em cache os quais foram adquiridos por um resolver local.
 Esses dados podem ser incompletos, mas melhora a performance do processo de recuperação
-when non-local data is repeatedly accessed.  Cached
+quando dados não-locais são repetidamente acessados.  Cached
 data is eventually discarded by a timeout mechanism.
 
 This functional structure isolates the problems of user interface,
